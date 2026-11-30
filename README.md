@@ -9,7 +9,7 @@ Since 2025, I've worked with startups and clients on web applications across AI,
 ## What I do
 
 - **Full-stack development:** responsive web applications, backend services, REST APIs, databases, and integrations.
-- **Mobile development:** independently built four complete applications with React Native.
+- **Mobile development:** independently built four complete logistics applications with React Native.
 - **Product design:** UI/UX design, prototyping, reusable interfaces, and turning product requirements into practical user experiences.
 - **AI-enabled products:** AI agents, MCP integrations, document extraction, OCR workflows, and AI-assisted applications.
 - **Delivery and engineering:** Git-based workflows, Docker, automated CI/CD, testing, debugging, and deployment setup.
