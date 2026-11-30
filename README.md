@@ -37,29 +37,36 @@ Git · GitHub · Docker · GitHub Actions · CI/CD · MCP · TypeScript Compiler
 
 ## Selected projects
 
-### FieldSOP — AI Maintenance Execution Platform
+### FieldSOP — AI-Assisted Field Maintenance Platform
 
-An industrial maintenance platform I designed and built to turn company-approved technical knowledge into guided, verifiable fieldwork.
+Personally designed and developed a multi-company field-maintenance platform for generator service teams. It combines technician workflows, equipment management, a governed SOP knowledge library, offline work packs and an Even Realities G2 companion plugin.
 
-- Multi-company workspaces with role-based access.
-- Asset and work-order workflows.
-- Controlled retrieval of approved standard operating procedures.
-- OCR and technical-document processing.
-- Offline work packs and synchronisation for field teams.
-- Technician assessments, readiness workflows, and maintenance analytics.
-- Smart-glasses integration work for Even Realities G2.
+- Company workspaces with role-based administrator, supervisor and technician access.
+- Equipment records, work orders, technician assignments and service reporting.
+- Controlled SOP library with PDF, text and Markdown ingestion, scanned-document OCR, independent approval, revision history and review tracking.
+- AI-assisted knowledge retrieval restricted to current, approved SOP versions.
+- Guided maintenance sessions, safety assessments, evidence capture and supervisor review.
+- Company-scoped offline work packs, queued updates, idempotent replay and conflict detection.
+- One-time pairing and device-scoped integration for Even Realities G2 glasses.
 
-### BranchLens — Git-Aware Code Analysis
+**Technology:** React, TypeScript, Vite, Python, FastAPI, SQLite, PostgreSQL, Tesseract OCR, Docker, GitHub Actions and the Even Realities SDK.
 
-A TypeScript-first static-analysis product I independently developed to help identify potentially breaking code changes between Git revisions.
+*Version 0.13.3 is a commercial pilot foundation, not a certified maintenance or safety system. Production and physical-device validation remain in progress.*
 
-- Compares resolved call symbols across revisions.
-- Includes TypeScript compiler and project-reference analysis.
-- Supports declaration checks and regression testing.
-- Includes CLI and MCP preflight workflows.
-- Dashboard capabilities for repository scans, findings, coverage, architecture visualisation, and workspace management.
+### BranchLens — Git-Aware TypeScript Code Impact Analysis
 
-The product has been implemented; public deployment is still pending.
+Personally developed a TypeScript-first static-analysis tool that compares resolved call symbols across Git revisions to identify potentially breaking changes at affected call sites.
+
+- Analyses resolved calls against changed declarations across Git snapshots.
+- Detects newly introduced argument, arity and overload diagnostics at unchanged call sites.
+- Checks removed or renamed declarations against previously resolved references.
+- Evaluates nested TypeScript project configurations and project references.
+- Provides a Python CLI, MCP preflight workflow and GitHub Actions pull-request backstop.
+- Reports findings, test references, analysis gaps and recommended next actions.
+
+**Technology:** Python, TypeScript Compiler API, Git, MCP and GitHub Actions.
+
+*The TypeScript-first analysis core is experimental and advisory. It does not execute project code or provide runtime test coverage; independent validation against real pull requests remains a release requirement. Public deployment is pending.*
 
 ### Valetora — Spending Controls for AI Agents
 
