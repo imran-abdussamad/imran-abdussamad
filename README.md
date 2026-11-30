@@ -9,6 +9,7 @@ Since 2025, I've worked with startups and clients on web applications across AI,
 ## What I do
 
 - **Full-stack development:** responsive web applications, backend services, REST APIs, databases, and integrations.
+- **Mobile development:** independently built four complete applications with React Native.
 - **Product design:** UI/UX design, prototyping, reusable interfaces, and turning product requirements into practical user experiences.
 - **AI-enabled products:** AI agents, MCP integrations, document extraction, OCR workflows, and AI-assisted applications.
 - **Delivery and engineering:** Git-based workflows, Docker, automated CI/CD, testing, debugging, and deployment setup.
@@ -29,6 +30,10 @@ MongoDB · PostgreSQL · SQLite
 
 **Tools and integrations**  
 Git · GitHub · Docker · GitHub Actions · CI/CD · MCP · TypeScript Compiler API · OCR and document extraction · Paystack
+
+## Current learning
+
+- **Foundry:** learning the Foundry toolchain for smart-contract development and testing.
 
 ## Selected projects
 
