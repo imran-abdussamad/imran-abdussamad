@@ -1,8 +1,8 @@
 # Imran Abdussamad
 
-**Full-Stack Developer · Product Builder · Product Design**
+**Full-Stack Developer · Product Builder**
 
-I design and build web applications and software products, working across frontend and backend engineering, APIs, AI integrations, and product design. I enjoy taking an idea from early product thinking and prototyping through implementation and delivery.
+I build web applications and software products, working across frontend and backend engineering, APIs, and AI integrations. I enjoy taking an idea from initial requirements through implementation and delivery.
 
 Since 2025, I've worked with startups and clients on web applications across AI, logistics, EdTech, and e-commerce, alongside projects in fintech and Web3. Some client work is covered by NDAs.
 
@@ -10,7 +10,6 @@ Since 2025, I've worked with startups and clients on web applications across AI,
 
 - **Full-stack development:** responsive web applications, backend services, REST APIs, databases, and integrations.
 - **Mobile development:** Built and delivered four complete React Native applications for multi-vendor platforms, with end-to-end functionality and user-focused experiences.
-- **Product design:** UI/UX design, prototyping, reusable interfaces, and turning product requirements into practical user experiences.
 - **AI-enabled products:** AI agents, MCP integrations, document extraction, OCR workflows, and AI-assisted applications.
 - **Delivery and engineering:** Git-based workflows, Docker, automated CI/CD, testing, debugging, and deployment setup.
 
@@ -39,7 +38,7 @@ Git · GitHub · Docker · GitHub Actions · CI/CD · MCP · TypeScript Compiler
 
 ### FieldSOP — AI-Assisted Field Maintenance Platform
 
-Personally designed and developed a multi-company field-maintenance platform for generator service teams. It combines technician workflows, equipment management, a governed SOP knowledge library, offline work packs and an Even Realities G2 companion plugin.
+Personally built a multi-company field-maintenance platform for generator service teams. It combines technician workflows, equipment management, a governed SOP knowledge library, offline work packs and an Even Realities G2 companion plugin.
 
 - Company workspaces with role-based administrator, supervisor and technician access.
 - Equipment records, work orders, technician assignments and service reporting.
